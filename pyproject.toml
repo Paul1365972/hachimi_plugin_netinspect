@@ -1,0 +1,11 @@
+[project]
+name = "hachimi-plugin-netinspect"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "cryptography>=45.0.5",
+    "msgpack>=1.1.1",
+    "requests>=2.32.4",
+]
